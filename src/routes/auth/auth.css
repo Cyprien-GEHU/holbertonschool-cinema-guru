@@ -1,0 +1,68 @@
+/* h1 */
+.register-container h1,
+.login-container h1 {
+    color: #000000;
+    font-size: 19px;
+    margin: 5px;
+}
+
+/* auth from*/
+.auth-form {
+    height: 361px;
+    width: 450px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    background-color: #FFFFFF;
+}
+
+.auth-button {
+    width: 50%;
+    background-color: #BB000E;
+    border: none;
+    padding: 16px;
+    color: #FFFFFF;
+}
+
+.auth-button-active {
+    background-color: #E31C25;
+}
+
+/* formulaire login form */
+.login-container, .register-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px;
+    gap: 32px
+}
+
+.input-container {
+    width: 100%;
+    gap: 20px;
+}
+
+.login-container .input,
+.register-container .input {
+    background-color: #FFFFFF;
+    width: 200%;
+    color: #000000;
+}
+
+/* input form*/
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    right: 25%;
+    width: 50%;
+    text-align: left;
+}
+
+.input-text {
+display: flex;}
+
+.input-label {
+    font-size: 16px;
+    color: #000000;
+}

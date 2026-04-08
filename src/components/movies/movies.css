@@ -1,0 +1,145 @@
+/** FILTER **/
+
+.filter-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  padding: 10px 0;
+  box-sizing: border-box;
+}
+
+.input-filter {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-line {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.input-line > * {
+  flex: 1;
+  min-width: 80px;
+  text-align: left;
+    color: #ffffff;
+}
+
+.Search-bar {
+  width: 90%;
+}
+
+.input-line .input-label {
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.input-line input {
+  width: 150%;
+}
+
+.selector {
+  height: 30px;
+}
+
+/** TAG **/
+.genres-list {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  height: 30px;
+  list-style: none;
+}
+
+.tag-items {
+  display: inline-block;
+  padding: 2px 12px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 30px;
+  height: 30px;
+  color: white;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+  border: #e31c25 solid 1px;
+}
+
+/* Hover */
+.tag-items:hover {
+  background-color: #e31c25;
+  transform: scale(1.05);
+}
+
+.tag-items.selected-item {
+  background-color: #e31c25;
+  font-weight: 600;
+}
+
+.tag-items.filter {
+  opacity: 0.9;
+}
+
+/** Movie card part **/
+.list-movies {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  list-style: none;
+  flex: 0 0 22%;
+  box-shadow: #2d2d2d 5px 5px 3px 0px;
+}
+
+.movie-icons {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    padding: 10px 0;
+}
+
+.movie-icons .star-icon{
+  color: gold;
+  font-size: 18px;
+}
+.movie-icons .clock-icon {
+    color: #bb000e;
+}
+
+.title {
+  background-color: #66666663;
+  color: white;
+  padding: 5px 5px;
+}
+
+.synopsis {
+  color: #dddddd;
+  background-color: #1a1a1a;
+  padding: 8px 10px;
+  font-size: 14px;
+  flex: 1;
+}
+
+.movie-genre {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px 10px;
+  background-color: #1a1a1a;
+  justify-content: center;
+  gap: 15px;
+}
+
+.movie-genre .genre {
+  background-color: #bb000e;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 10px;
+}

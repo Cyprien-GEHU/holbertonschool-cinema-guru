@@ -1,0 +1,151 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+body {
+  margin: 0;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #161616;
+  color: white;
+  width: 100%;
+  box-sizing: border-box;
+  height: 60px;
+  padding: 0 10px 0 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header-title {
+  font-size: 16px;
+  word-spacing: 3px;
+  letter-spacing: 0.5px;
+  font-weight: 300;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-nav img {
+  width: 41px;
+  height: 41px;
+  border-radius: 50%;
+  border: solid 2px #bb000e;
+}
+
+.header-nav p {
+  font-size: 16px;
+  font-weight: 100;
+}
+
+/* Logout */
+.logout-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #bb000e;
+  padding-left: 10px;
+  transition: 0.3s;
+}
+
+.logout-container:hover {
+  color: #e31c25;
+  cursor: pointer;
+}
+
+.logout-container button {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* SIDEBAR */
+/* ========================= */
+.sidebar-nav {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  height: calc(100vh - 60px);
+  background-color: #bb000e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.5s ease;
+}
+
+.sidebar-l {
+  width: 250px;
+}
+
+.sidebar-sm {
+  width: 60px;
+}
+
+/* List */
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar-item:hover {
+  background-color: #e31c25;
+}
+
+.sidebar-item-selected {
+  background-color: #e31c25;
+}
+
+/* Text */
+.sidebar-text {
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.sidebar-sm .sidebar-text {
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}
+
+
+.sidebar-sm .sidebar-item {
+  justify-content: center;
+}
+
+/* ========================= */
+/* ACTIVITIES */
+/* ========================= */
+.sidebar-activities {
+  padding: 15px;
+  background-color: #2c2c2c;
+}
+
+.sidebar-hidden {
+  display: none;
+}

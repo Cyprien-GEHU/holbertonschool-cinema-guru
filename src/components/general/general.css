@@ -1,0 +1,79 @@
+/* button params*/
+.button {
+    background-color: #BB000E;
+    border: none;
+    width: 25%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-self: flex-end;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color:#E31C25;
+    cursor: pointer;
+}
+
+/* input params*/
+.input {
+    font-size: 21px;
+    border: none;
+    background-color: #2C2C2C;
+    border-bottom: 1px solid #BB000E;
+}
+
+.input:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: transparent;
+  border-bottom: 1px solid #BB000E;
+}
+
+/* SELECT PART*/
+.selector {
+    border: none;
+    background-color: #2C2C2C;
+    border-bottom: 1px solid #BB000E;
+    font-size: 16px;
+}
+
+/* SEARCH BAR PART */
+.Search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #2C2C2C;
+  border-radius: 30px;       
+  width: 50%;                
+  padding: 5px 15px;         
+  gap: 10px;              
+}
+
+.Search-bar .search-icon {
+  color: #aaaaaa;           
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+/* Input */
+.Search-bar input {
+  border: none;              
+  background-color: transparent; 
+  color: white;
+  flex: 1;                   
+  font-size: 16px;
+  outline: none;             
+  padding: 5px;
+}
+
+/* Placeholder */
+.Search-bar input::placeholder {
+  color: #aaaaaa;   
+  opacity: 1;       
+  transition: color 0.3s ease;
+}
+
+.Search-bar:hover .search-icon,
+.Search-bar:hover input::placeholder {
+  color: #FFFFFF;
+}
